@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.mayermecanica.producao",
+    "sha256_cert_fingerprints": ["44:1A:E0:D3:38:AA:FA:18:C6:DF:97:A1:A4:59:E7:9C:25:0B:C4:01:1C:AD:E8:4F:72:8E:26:0F:40:91:B6:B2"]
+  }
+}]
