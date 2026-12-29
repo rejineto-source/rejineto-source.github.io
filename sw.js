@@ -1,5 +1,5 @@
 /* Guarda a tela do app para abrir rápido; os dados vêm sempre da internet */
-const CACHE="producao-mayer-v6";
+const CACHE="producao-mayer-v22";
 const ARQ=["./","index.html","manifest.webmanifest","icon-192.png","icon-512.png"];
 self.addEventListener("install",e=>{e.waitUntil(caches.open(CACHE).then(c=>c.addAll(ARQ)).then(()=>self.skipWaiting()))});
 self.addEventListener("activate",e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim()))});
